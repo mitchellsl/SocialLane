@@ -1,0 +1,161 @@
+{
+  "woningen": [
+    {
+      "title": "Toussaintkade 23, 2513 CK 'S-GRAVENHAGE",
+      "status": "beschikbaar",
+      "vraagprijs": "€ 1.475.000,- k.k.",
+      "woonoppervlakte": "810",
+      "bouwjaar": "1862",
+      "aantal_kamers": "8",
+      "aantal_slaapkamers": "5",
+      "energieklasse": "D",
+      "type_woning": "Herenhuis",
+      "ligging": "aan water",
+      "locatie": "'S-GRAVENHAGE",
+      "description": "Prachtig herenhuis aan het water met authentieke details en ruime indeling."
+    },
+    {
+      "title": "Esdoornstraat 105, 2565 HP 'S-GRAVENHAGE",
+      "status": "beschikbaar",
+      "vraagprijs": "€ 500.000,- k.k.",
+      "woonoppervlakte": "449",
+      "bouwjaar": "1919",
+      "aantal_kamers": "5",
+      "aantal_slaapkamers": "3",
+      "energieklasse": "C",
+      "type_woning": "Tussenwoning",
+      "ligging": "in woonwijk",
+      "locatie": "'S-GRAVENHAGE",
+      "description": "Sfeervolle tussenwoning met authentieke details en moderne voorzieningen."
+    },
+    {
+      "title": "Obrechtstraat 390, 2517 VH 'S-GRAVENHAGE",
+      "status": "beschikbaar",
+      "vraagprijs": "€ 695.000,- k.k.",
+      "woonoppervlakte": "490",
+      "bouwjaar": "1896",
+      "aantal_kamers": "6",
+      "aantal_slaapkamers": "4",
+      "energieklasse": "D",
+      "type_woning": "Herenhuis",
+      "ligging": "in centrum",
+      "locatie": "'S-GRAVENHAGE",
+      "description": "Karakteristiek herenhuis met veel authentieke details en een royale tuin."
+    },
+    {
+      "title": "Van Nijenrodestraat 19, 2597 RJ 'S-GRAVENHAGE",
+      "status": "beschikbaar",
+      "vraagprijs": "€ 1.000.000,- k.k.",
+      "woonoppervlakte": "605",
+      "bouwjaar": "1926",
+      "aantal_kamers": "7",
+      "aantal_slaapkamers": "5",
+      "energieklasse": "C",
+      "type_woning": "Villa",
+      "ligging": "in woonwijk",
+      "locatie": "'S-GRAVENHAGE",
+      "description": "Ruime villa met veel privacy en een prachtige tuin in een gewilde woonwijk."
+    },
+    {
+      "title": "Sportlaan 994, 2566 NE 'S-GRAVENHAGE",
+      "status": "beschikbaar",
+      "vraagprijs": "€ 425.000,- k.k.",
+      "woonoppervlakte": "251",
+      "bouwjaar": "1954",
+      "aantal_kamers": "4",
+      "aantal_slaapkamers": "3",
+      "energieklasse": "C",
+      "type_woning": "Eengezinswoning",
+      "ligging": "in woonwijk",
+      "locatie": "'S-GRAVENHAGE",
+      "description": "Goed onderhouden eengezinswoning met voor- en achtertuin."
+    },
+    {
+      "title": "Binckhorstlaan 311R, 2516 BC 'S-GRAVENHAGE",
+      "status": "beschikbaar",
+      "vraagprijs": "€ 365.000,- k.k.",
+      "woonoppervlakte": "246",
+      "bouwjaar": "2019",
+      "aantal_kamers": "3",
+      "aantal_slaapkamers": "2",
+      "energieklasse": "A",
+      "type_woning": "Appartement",
+      "ligging": "in centrum",
+      "locatie": "'S-GRAVENHAGE",
+      "description": "Modern appartement met balkon en energiezuinige voorzieningen."
+    }
+  ],
+  "team_members": [
+    {
+      "name": "Rogier Snoek",
+      "title": "Register Makelaar Taxateur o.g.",
+      "role": "Eigenaar"
+    },
+    {
+      "name": "Karen Spaans",
+      "title": "Register Makelaar Taxateur o.g.",
+      "role": "Eigenaar"
+    },
+    {
+      "name": "Carmen Klein",
+      "title": "Office Manager",
+      "role": "Office Manager"
+    },
+    {
+      "name": "Marian de Jong",
+      "title": "Office Manager",
+      "role": "Office Manager"
+    }
+  ],
+  "company_info": {
+    "name": "RM WONEN NVM MAKELAARS",
+    "tagline": "RM WONEN, de makelaar die je écht verder helpt!",
+    "subtitle": "WOON & GENIET",
+    "address": {
+      "street": "Javastraat 293",
+      "postal_code": "2585 AL",
+      "city": "'S-Gravenhage"
+    },
+    "contact": {
+      "phone": "070-3659063",
+      "email": "thuis@rmwonen.nl"
+    },
+    "business_details": {
+      "kvk": "52458059",
+      "btw": "850454475B01"
+    },
+    "opening_hours": {
+      "weekdays": "9.00 - 17.30 uur",
+      "saturday_phone": "11.00 - 15.30 uur"
+    },
+    "stats": {
+      "huizen_verkocht": "850",
+      "huizen_aangekocht": "510",
+      "taxaties": "1820"
+    },
+    "reviews": {
+      "rating": "9,6",
+      "total": "720 reviews",
+      "rating_aankoop": "9,7",
+      "rating_verkoop": "9,6"
+    }
+  },
+  "services": [
+    {
+      "title": "Verkopen",
+      "description": "Je woning verkopen, dat doe je niet elke dag. Hoe handig is het dan om een fijne makelaar aan je zij te hebben die je met raad en daad bij staat. Samen gaan we ervoor om je woning tegen de best mogelijke prijs te verkopen. Van het presenteren van je woning en het begeleiden van de bezichtigingen tot aan het officiële gedeelte bij de notaris: wij zijn erbij! Dat doen we met 100% inzet en eerlijk advies."
+    },
+    {
+      "title": "Aankopen",
+      "description": "Samen gaan we op zoek naar je ideale woning. Van het inventariseren van je woonwensen tot aan het officiële gedeelte bij de notaris: wij zijn erbij! Dat doen we met 100% inzet en eerlijk advies."
+    },
+    {
+      "title": "Taxaties",
+      "description": "Je huis laten taxeren? Dan ben je bij ons aan het juiste adres. Aan de hand van de richtlijnen van NWWI, geven wij een deskundige waardeoordeel van je woning. Om inzicht te krijgen in de waarde van de woning zijn wij je graag van dienst door met deskundige blik naar de woning te kijken. Wij letten daarbij onder meer op het type huis, de grootte, de staat van onderhoud en de ligging."
+    },
+    {
+      "title": "Downloads",
+      "description": "RM wonen hoopt u met deze lijst overeenkomsten, formulieren en reglementen een heleboel zoekwerk uit handen te nemen."
+    }
+  ]
+}

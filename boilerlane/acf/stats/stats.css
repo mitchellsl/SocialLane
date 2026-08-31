@@ -1,0 +1,29 @@
+.stats {
+	padding: 60px 0;
+}
+
+.stats-row {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 40px;
+}
+
+.stat-item {
+	text-align: center;
+	min-width: 200px;
+}
+
+.stat-number {
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 1.2;
+	margin-bottom: 10px;
+}
+
+.stat-label {
+	font-size: 18px;
+	font-weight: 400;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
