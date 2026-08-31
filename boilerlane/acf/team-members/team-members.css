@@ -1,0 +1,55 @@
+.team-members {
+	padding: 60px 0;
+}
+
+.team-heading {
+	text-align: center;
+	margin-bottom: 40px;
+}
+
+.team-heading h2 {
+	font-size: 36px;
+	font-weight: 700;
+}
+
+.team-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 40px;
+	justify-content: center;
+}
+
+.team-member-card {
+	text-align: center;
+	max-width: 300px;
+}
+
+.team-member-photo {
+	margin-bottom: 20px;
+	overflow: hidden;
+	border-radius: 8px;
+}
+
+.team-member-photo img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.team-member-name {
+	font-size: 24px;
+	font-weight: 700;
+	margin-bottom: 8px;
+}
+
+.team-member-title {
+	font-size: 16px;
+	font-weight: 400;
+	margin-bottom: 12px;
+	color: #666;
+}
+
+.team-member-bio {
+	font-size: 14px;
+	line-height: 1.6;
+}

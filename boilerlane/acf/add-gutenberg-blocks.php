@@ -36,4 +36,10 @@ include 'newsletter/newsletter-gutenberg.php';
 
 include 'post-block/post-block-gutenberg.php';
 
+include 'stats/stats-gutenberg.php';
+
+include 'team-members/team-members-gutenberg.php';
+
+include 'property-cards/property-cards-gutenberg.php';
+
 ?>
